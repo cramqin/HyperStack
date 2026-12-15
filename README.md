@@ -1,5 +1,7 @@
 # HyperStack
 
+UPDATE: As of December 2026, Global Builds already implement Stacked Widgets. Use this only if not implemented in your ROM.
+
 **Unlock home-screen stacked widgets on HyperOS 4 (Global) — safely and reversibly.**
 
 HyperOS 4's System Launcher (V8, the Flutter/Rust rewrite) ships widget stacking but gates
